@@ -1,4 +1,3 @@
-Some great **droppy** starting points...
 ***
 
 * [Wiki Home](https://github.com/droppyjs/droppy/wiki)
