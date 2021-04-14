@@ -1,0 +1,1 @@
+There are a variety of ways that you can setup **droppy**, here is a compiled list to help you decide. 
