@@ -1,1 +1,16 @@
 There are a variety of ways that you can setup **droppy**, here is a compiled list to help you decide. 
+
+# Service Managers
+
+Enable booting on load, and easy service management (e.g. stop, stop, restart, and status).
+
+* init.d
+* systemd
+
+# Reverse Proxies 
+
+Sometimes you will want droppy to live behind a reverse proxy.
+
+* Caddy
+* nginx
+* Apache
