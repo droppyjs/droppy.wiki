@@ -8,7 +8,7 @@ There are a variety of ways that you can setup **droppy**, here is a compiled li
 Enable booting on load, and easy service management (e.g. stop, stop, restart, and status).
 
 * [init.d](https://github.com/droppyjs/droppy/wiki/Installation-Guide:-init.d)
-* systemd
+* [systemd](https://github.com/droppyjs/droppy/wiki/Installation-Guide:-systemd)
 
 # Reverse Proxies 
 
