@@ -1,3 +1,7 @@
+***
+> [Wiki Home](https://github.com/droppyjs/droppy/wiki) / [Installation Guides](https://github.com/droppyjs/droppy/wiki/Installation-Guides) / **init.d** 
+***
+
 This guide is for how you can setup **droppy** with init.d. In a lot of linux distributions, init.d is used for services. Once setup, you (or anyone with `sudo` on your server) can be manage droppy through the [`service`](https://manpages.ubuntu.com/manpages/bionic/man8/service.8.html) command. 
 
 # Configuration 
