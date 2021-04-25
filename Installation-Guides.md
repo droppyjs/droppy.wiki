@@ -1,4 +1,3 @@
-***
 > [Wiki Home](https://github.com/droppyjs/droppy/wiki) / **Installation Guides**
 ***
 
