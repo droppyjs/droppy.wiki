@@ -16,4 +16,4 @@ Sometimes you will want droppy to live behind a reverse proxy.
 
 * Caddy
 * [nginx](https://github.com/droppyjs/droppy/wiki/Installation-Guide:-nginx)
-* Apache
+* [Apache](https://github.com/droppyjs/droppy/wiki/Installation-Guide:-Apache)
