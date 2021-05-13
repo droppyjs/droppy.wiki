@@ -15,5 +15,5 @@ Enable booting on load, and easy service management (e.g. stop, stop, restart, a
 Sometimes you will want droppy to live behind a reverse proxy.
 
 * Caddy
-* nginx
+* [nginx](https://github.com/droppyjs/droppy/wiki/Installation-Guide:-nginx)
 * Apache
